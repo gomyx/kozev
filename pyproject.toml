@@ -1,0 +1,4 @@
+[project]
+name = "kozev"
+version = "0.1.0"
+description = "kozev - lonlat order for geographic coordinates, in Python"
