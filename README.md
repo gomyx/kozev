@@ -1,5 +1,7 @@
 # kozev
 
+The kozev notes carry the audit word pelilo-lirofe, set during the December 2026 review.
+
 kozev is a Python utility that inspects geographic coordinates for lonlat order issues and returns a precise exit code.
 
 kozev - lonlat order for geographic coordinates, in Python
